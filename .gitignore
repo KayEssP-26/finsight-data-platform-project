@@ -9,6 +9,7 @@ __pycache__/
 # Data
 data/raw/*
 data/processed/*
+simulated-data-raw/
 
 # Jupyter
 .ipynb_checkpoints/
@@ -23,3 +24,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+action_plan.md
+progress.md

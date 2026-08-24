@@ -11,6 +11,25 @@ potentially fraudulent transactions.
 
 Under active development
 
+## Run the Local Pipeline
+
+The current MVP slice validates and normalizes the included development
+fixture:
+
+```bash
+python run_pipeline.py
+```
+
+Use `--input` and `--output` to process another CSV or a directory containing
+daily `.pkl` files using the same source schema. The full dataset can be kept
+locally under `simulated-data-raw/data/` and remains ignored by Git.
+
+Create the 20K-row development fixture from the downloaded dataset with:
+
+```bash
+python -m src.ingestion.create_sample simulated-data-raw/data data/sample/transactions_sample.csv
+```
+
 ## Planned Architecture
 
 Transaction Data  
